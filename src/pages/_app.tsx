@@ -9,9 +9,15 @@ import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import { useRouter } from "next/router";
 import Dashboard from "@/component/Dashboard";
+import { useEffect } from "react";
+import { installAuthInterceptor } from "@/API/authInterceptor";
 
 export default function App({ Component, pageProps }: AppProps) {
   const router = useRouter()
+
+  useEffect(() => {
+    installAuthInterceptor();
+  }, []);
 
   return (
     <Provider store={store}>
