@@ -148,5 +148,12 @@ const Endpoint = {
   ROLE_DEPARTMENT_COMPANY_GET_BY_ID: `${BaseURL}/api/roleDepartmentCompany/getbyid`,
   ROLE_DEPARTMENT_COMPANY_UPDATE: `${BaseURL}/api/roleDepartmentCompany/update`,
   ROLE_DEPARTMENT_COMPANY_DELETE: `${BaseURL}/api/roleDepartmentCompany/delete`,
+
+  // quality packaging
+  QP_CALC_BOX: `${BaseURL}/api/qp/calc/box`,
+  QP_FLUTES: `${BaseURL}/api/qp/flutes`,
+  QP_PAPER_GRADES: `${BaseURL}/api/qp/paper-grades`,
+  QP_SETTINGS: `${BaseURL}/api/qp/settings`,
+  QP_BOX_SPECS: `${BaseURL}/api/qp/box-specs`,
 };
 export default Endpoint;

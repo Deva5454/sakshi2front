@@ -116,6 +116,15 @@ const Dashboard: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
   const transitionDuration = 300;
   const transitionEasing = "cubic-bezier(0.4, 0, 0.2, 1)";
 
+  // On a phone the open sidebar takes most of the screen and squeezes every
+  // page, so start with it collapsed on narrow screens. The menu button still
+  // opens it.
+  useEffect(() => {
+    if (typeof window !== "undefined" && window.innerWidth < 768) {
+      setDrawerOpen(false);
+    }
+  }, []);
+
   // Function to get current page title
   const getCurrentPageTitle = () => {
     // First check if we're in setup submenu
